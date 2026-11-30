@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0118-pascals-triangle) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0135-candy) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0115-distinct-subsequences) |
