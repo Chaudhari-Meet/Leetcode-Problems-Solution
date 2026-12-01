@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0941-valid-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
 | [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1254-number-of-closed-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0496-next-greater-element-i) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1927-sum-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1927-sum-game) |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0169-majority-element) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1267-count-servers-that-communicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1267-count-servers-that-communicate) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -542,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -740,6 +745,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0506-relative-ranks](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
+| [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2333-minimum-sum-of-squared-difference) |
