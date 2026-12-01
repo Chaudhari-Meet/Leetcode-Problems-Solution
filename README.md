@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0860-lemonade-change) |
 | [0941-valid-mountain-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0941-valid-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
 | [1254-number-of-closed-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -738,6 +739,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0506-relative-ranks) |
+| [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2333-minimum-sum-of-squared-difference) |
