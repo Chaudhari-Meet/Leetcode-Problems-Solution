@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0169-majority-element) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
 | [0091-decode-ways](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0115-distinct-subsequences) |
@@ -546,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0215-kth-largest-element-in-an-array) |
