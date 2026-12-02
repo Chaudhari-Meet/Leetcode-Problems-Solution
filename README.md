@@ -400,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0142-linked-list-cycle-ii) |
+| [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0455-assign-cookies) |
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0155-min-stack) |
+| [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [2241-design-an-atm-machine](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2241-design-an-atm-machine) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0242-valid-anagram) |
+| [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -750,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0506-relative-ranks](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
@@ -799,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 ## Rolling Hash
 |  |
