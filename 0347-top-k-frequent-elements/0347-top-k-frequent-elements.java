@@ -2,10 +2,10 @@ class Solution {
     public int[] topKFrequent(int[] nums, int k) {
         Map<Integer,Integer> count = new HashMap<>();
         for(int i : nums){
-            count.put(i,count.getOrDefault(i,0) + 1);
+            count.merge(i, 1, Integer :: sum);
         }
         PriorityQueue<Integer> minHeap = new PriorityQueue<>((a,b) -> Integer.compare(count.get(a),count.get(b)));
-        
+
         for (int key : count.keySet()) {
             minHeap.offer(key);
             if (minHeap.size() > k) {
