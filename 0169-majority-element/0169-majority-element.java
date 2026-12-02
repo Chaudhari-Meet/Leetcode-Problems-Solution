@@ -1,21 +1,17 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int candidate=0;
-        int count=0;
-        for(int i=0;i<nums.length;i++)
-        {
-            if(count==0)
-            candidate=nums[i];
-
-            if(candidate==nums[i])
-            {
-                count++;
-            }
-            else
-            {
-                count--;
+        Map<Integer,Integer> map = new HashMap<>();
+        for(int i : nums){
+            map.merge(i,1,Integer :: sum);
+        }
+        int m = Collections.max(map.values());
+        int ans = 0;
+        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
+            if (entry.getValue() == m) {
+                ans = entry.getKey();
+                break;
             }
         }
-        return candidate;
+    return ans;
     }
 }
