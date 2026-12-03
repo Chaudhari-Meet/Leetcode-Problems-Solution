@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0496-next-greater-element-i) |
+| [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
 | [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
@@ -861,4 +863,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0347-top-k-frequent-elements) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
+## Randomized
+|  |
+| ------- |
+| [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
 <!---LeetCode Topics End-->
