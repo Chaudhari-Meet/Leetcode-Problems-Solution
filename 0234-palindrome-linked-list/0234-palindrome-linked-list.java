@@ -10,16 +10,28 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        Deque<Integer> queue = new ArrayDeque<>();
-        while(head!=null){
-            queue.offerFirst(head.val);
-            head=head.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast.next!=null && fast.next.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        while(!queue.isEmpty()){
-            if(queue.size() == 1){return true;}
-            if(queue.pollFirst() != queue.pollLast()){
+        ListNode prev = null;
+        ListNode curr = slow.next;
+        while(curr != null){
+            ListNode nextNode = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = nextNode;
+        }
+        ListNode p1 = head;
+        ListNode p2 = prev;
+        while(p2 != null){
+            if(p1.val != p2.val){
                 return false;
             }
+            p1=p1.next;
+            p2=p2.next;
         }
         return true;
     }
