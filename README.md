@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0239-sliding-window-maximum) |
+| [0303-range-sum-query-immutable](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0303-range-sum-query-immutable) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -556,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
+| [0303-range-sum-query-immutable](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0303-range-sum-query-immutable) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1357-apply-discount-every-n-orders) |
