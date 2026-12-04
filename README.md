@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0118-pascals-triangle) |
@@ -438,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
@@ -597,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0215-kth-largest-element-in-an-array) |
@@ -772,6 +775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
@@ -943,4 +947,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0523-continuous-subarray-sum) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
