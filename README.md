@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [1037-valid-boomerang](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1037-valid-boomerang) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0941-valid-mountain-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0941-valid-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [1037-valid-boomerang](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
@@ -859,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0836-rectangle-overlap) |
+| [1037-valid-boomerang](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1037-valid-boomerang) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Simulation
 |  |
