@@ -6,8 +6,10 @@ class Solution {
 
         while (i < j) {
             char smaller = (char) Math.min(arr[i], arr[j]);
-            arr[i++] = smaller;
-            arr[j--] = smaller;
+            arr[i] = smaller;
+            arr[j] = smaller;
+            i++;
+            j--;
         }
 
         return new String(arr);
