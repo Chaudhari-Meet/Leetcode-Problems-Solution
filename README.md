@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0401-binary-watch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -889,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0022-generate-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0301-remove-invalid-parentheses) |
+| [0401-binary-watch](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0401-binary-watch) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 ## Heap (Priority Queue)
 |  |
