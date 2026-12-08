@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3886-sum-of-sortable-integers) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3904-smallest-stable-index-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -930,6 +932,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2097-valid-arrangement-of-pairs) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
