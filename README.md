@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0941-valid-mountain-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0941-valid-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
+| [0997-find-the-town-judge](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0997-find-the-town-judge) |
 | [1037-valid-boomerang](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0525-contiguous-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0594-longest-harmonious-subsequence) |
+| [0997-find-the-town-judge](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1054-distant-barcodes) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
@@ -924,6 +926,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2097-valid-arrangement-of-pairs) |
