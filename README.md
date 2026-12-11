@@ -774,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0938-range-sum-of-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
@@ -803,6 +804,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0841-keys-and-rooms) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
@@ -935,6 +937,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0301-remove-invalid-parentheses) |
 | [0401-binary-watch](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0401-binary-watch) |
+| [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1096-brace-expansion-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1096-brace-expansion-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -975,6 +978,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1063,6 +1067,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Pigeonhole Principle
 |  |
