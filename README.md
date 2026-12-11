@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0343-integer-break) |
 | [0400-nth-digit](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0400-nth-digit) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0347-top-k-frequent-elements) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0389-find-the-difference) |
@@ -282,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0389-find-the-difference) |
@@ -388,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0400-nth-digit](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0441-arranging-coins) |
@@ -685,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
