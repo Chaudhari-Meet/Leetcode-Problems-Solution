@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1572-matrix-diagonal-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1572-matrix-diagonal-sum) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -734,6 +735,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -993,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2076-process-restricted-friend-requests) |
@@ -1116,4 +1119,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
