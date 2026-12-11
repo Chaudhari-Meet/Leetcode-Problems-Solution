@@ -1,22 +1,28 @@
 class Solution {
     public int alternateDigitSum(int n) {
-        Deque<Integer> queue = new ArrayDeque<>();
-        int i = 0;
-        int sum = 0;
-        while(n!=0){
-            int rem = n % 10;
-            queue.offer(rem);
-            n=n/10;
+        int d=0;
+        int num=n;
+        while(num!=0){
+            num=num/10;
+            d++;
         }
-        while(!queue.isEmpty()){
-            int num = queue.pollLast();
-            if(i%2==0){
-                sum+=num;
+        boolean isPositive =true;
+        if(d%2==0){
+            isPositive=false;
+        }
+        int sum=0;
+        while(n!=0){
+            int id=n%10;
+            if(isPositive){
+                sum+=id;
             }else{
-                sum-=num;
-            }
-            i--;
+                sum-=id;
+                    }
+                    n=n/10;
+                    isPositive=!isPositive;
         }
         return sum;
     }
 }
+
+    
