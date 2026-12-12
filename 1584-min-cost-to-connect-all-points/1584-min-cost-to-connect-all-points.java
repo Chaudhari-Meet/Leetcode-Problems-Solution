@@ -1,42 +1,78 @@
 class Solution {
-    static class Edge {
-        int to;
+    class Edge {
         int weight;
+        int u;
+        int v;
 
-        Edge(int to, int weight) {
-            this.to = to;
+        public Edge(int weight, int u, int v) {
             this.weight = weight;
+            this.u = u;
+            this.v = v;
         }
     }
 
-    public int minCostConnectPoints(int[][] points) {
-        int n = points.length;
-        boolean[] inMST = new boolean[n];
-        PriorityQueue<Edge> pq = new PriorityQueue<>((a, b) -> Integer.compare(a.weight, b.weight));
+    int[] parent;
+    int[] rank;
 
-        pq.offer(new Edge(0, 0));
+    public int find(int node) {
+        if (parent[node] == node) {
+            return node;
+        }
+        return parent[node] = find(parent[node]); // Path compression
+    }
+
+    public boolean union(int u, int v) {
+        int rootU = find(u);
+        int rootV = find(v);
+        if (rootU == rootV) {
+            return false;
+        }
+        if (rank[rootU] < rank[rootV]) {
+            parent[rootU] = rootV;
+        } else if (rank[rootV] < rank[rootU]) {
+            parent[rootV] = rootU;
+        } else {
+            parent[rootV] = rootU;
+            rank[rootU]++;
+        }
+        return true;
+    }
+
+    public int kruskals(int V, List<Edge> edgeList) {
+        // Sort edges ascending by Manhattan distance
+        Collections.sort(edgeList, (a, b) -> Integer.compare(a.weight, b.weight));
 
         int mstCost = 0;
         int edgesUsed = 0;
 
-        while (!pq.isEmpty() && edgesUsed < n) {
-            Edge curr = pq.poll();
-            int u = curr.to;
-
-            if (inMST[u]) continue;
-
-            inMST[u] = true;
-            mstCost += curr.weight;
-            edgesUsed++;
-
-            for (int v = 0; v < n; v++) {
-                if (!inMST[v]) {
-                    int dist = Math.abs(points[u][0] - points[v][0]) + Math.abs(points[u][1] - points[v][1]);
-                    pq.offer(new Edge(v, dist));
+        for (Edge e : edgeList) {
+            if (union(e.u, e.v)) {
+                mstCost += e.weight;
+                edgesUsed++;
+                if (edgesUsed == V - 1) {
+                    break;
                 }
             }
         }
-
         return mstCost;
+    }
+
+    public int minCostConnectPoints(int[][] points) {
+        int n = points.length;
+        if (n <= 1) return 0;
+        parent = new int[n];
+        rank = new int[n];
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+        List<Edge> edgeList = new ArrayList<>();
+        for (int i = 0; i < n; i++) {
+            for (int j = i + 1; j < n; j++) {
+                int dist = Math.abs(points[i][0] - points[j][0]) 
+                         + Math.abs(points[i][1] - points[j][1]);
+                edgeList.add(new Edge(dist, i, j));
+            }
+        }
+        return kruskals(n, edgeList);
     }
 }
