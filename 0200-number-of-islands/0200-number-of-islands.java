@@ -10,7 +10,7 @@ class Solution {
         dfs(grid,i,j+1);
     }
     public int numIslands(char[][] grid) {
-        if(grid.length == 0 || grid ==null) return 0;
+        //if(grid.length == 0 || grid ==null) return 0;
         int m = grid.length;
         int n = grid[0].length;
         int count = 0;
