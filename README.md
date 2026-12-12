@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1488-avoid-flood-in-the-city](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1488-avoid-flood-in-the-city) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -480,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0724-find-pivot-index) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
