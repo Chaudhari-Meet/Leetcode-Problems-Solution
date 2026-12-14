@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0724-find-pivot-index](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0048-rotate-image) |
 | [0130-surrounded-regions](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1254-number-of-closed-islands) |
@@ -759,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1254-number-of-closed-islands) |
@@ -818,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
@@ -853,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0797-all-paths-from-source-to-target) |
