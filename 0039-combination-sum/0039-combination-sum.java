@@ -1,24 +1,37 @@
+import java.util.AbstractList;
 class Solution {
+        List<List<Integer>> res;
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        List<List<Integer>> res = new ArrayList<>();
-
-        makeCombination(candidates, target, 0, new ArrayList<>(), 0, res);
-        return res;        
+        return new AbstractList<List<Integer>>(){
+            public List<Integer> get(int index){
+                init();
+                return res.get(index);
+            }
+            public int size(){
+                init();
+                return res.size();
+            }
+            private void init(){
+                if(res != null){
+                    return;
+                }
+                res = new ArrayList<>();
+                backtrack(target,0,new ArrayList<>());
+            }
+            private void backtrack(int targetValue, int start, List<Integer> current){
+                if(targetValue == 0){
+                    res.add(new ArrayList<>(current));
+                    return;
+                }
+                for(int i=start; i<candidates.length; i++){
+                    if(candidates[i] > targetValue){
+                        continue;
+                    }
+                    current.add(candidates[i]);
+                    backtrack(targetValue - candidates[i],i,current);
+                    current.remove(current.size() -1);
+                }
+            }
+        };
     }
-
-    private void makeCombination(int[] candidates, int target, int idx, List<Integer> comb, int total, List<List<Integer>> res) {
-        if (total == target) {
-            res.add(new ArrayList<>(comb));
-            return;
-        }
-
-        if (total > target || idx >= candidates.length) {
-            return;
-        }
-
-        comb.add(candidates[idx]);
-        makeCombination(candidates, target, idx, comb, total + candidates[idx], res);
-        comb.remove(comb.size() - 1);
-        makeCombination(candidates, target, idx + 1, comb, total, res);
-    }    
 }
