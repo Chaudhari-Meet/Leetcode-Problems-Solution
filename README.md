@@ -1199,4 +1199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1584-min-cost-to-connect-all-points) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
