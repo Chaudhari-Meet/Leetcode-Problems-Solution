@@ -1,22 +1,34 @@
 class Solution {
     public int longestSubarray(int[] nums) {
-        int n = nums.length;
-        int[] left = new int[n], right = new int[n];  // the non-decreasing run that ends at i, that starts at i
-        Arrays.fill(left, 1);
-        Arrays.fill(right, 1);
-        for (int i = 1; i < n; i++)
-            if (nums[i - 1] <= nums[i])
-                left[i] = left[i - 1] + 1;
-        for (int i = n - 2; i >= 0; i--)
-            if (nums[i] <= nums[i + 1])
-                right[i] = right[i + 1] + 1;
-
-
-        int ans = Math.min(Arrays.stream(left).max().getAsInt() + 1, n);  // a whole run and one replaced neighbour
-        for (int i = 1; i < n - 1; i++)
-            if (nums[i - 1] <= nums[i + 1])  // nums[i] replaced: two runs glued together
-                ans = Math.max(ans, left[i - 1] + 1 + right[i + 1]);
-
-        return ans;
+        int length = nums.length;
+        if (length <= 2) {
+            return length;
+        }
+        int i = 0;
+        int res = 2;
+        List<int[]> list = new ArrayList<>();
+        int[] pre = new int[] { -1, -1 };
+        while (i < length) {
+            int count = 1;
+            while (i < length - 1 && nums[i] <= nums[i + 1]) {
+                count++;
+                i++;
+            }
+            list.add(new int[] { i - count + 1, i });
+            res = Math.max(res, count + (i - count + 1 != 0 || i != length - 1 ? 1 : 0));
+            if (pre[0] != pre[1] && count != 1) {
+                int a = nums[pre[1] - 1];
+                int b = nums[pre[1]];
+                int c = nums[i - count + 1];
+                int d = nums[i - count + 2];
+                if (b <= d || a <= c) {
+                    res = Math.max(res, i - pre[0] + 1);
+                }
+            }
+            pre[0] = i - count + 1;
+            pre[1] = i;
+            i++;
+        }
+        return res;
     }
 }
