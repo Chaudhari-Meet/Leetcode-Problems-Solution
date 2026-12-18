@@ -322,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0447-number-of-boomerangs](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0447-number-of-boomerangs) |
+| [0460-lfu-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0496-next-greater-element-i) |
 | [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0523-continuous-subarray-sum) |
@@ -536,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0234-palindrome-linked-list) |
+| [0460-lfu-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0460-lfu-cache) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -715,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0303-range-sum-query-immutable) |
+| [0460-lfu-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0460-lfu-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1357-apply-discount-every-n-orders) |
@@ -1248,4 +1251,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
