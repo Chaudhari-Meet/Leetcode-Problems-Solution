@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0343-integer-break) |
 | [0400-nth-digit](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0400-nth-digit) |
@@ -1275,4 +1276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0460-lfu-cache) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
