@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0519-random-flip-matrix](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0976-largest-perimeter-triangle) |
 | [1037-valid-boomerang](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1037-valid-boomerang) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -873,6 +875,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0547-number-of-provinces) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
@@ -915,6 +918,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0695-max-area-of-island) |
