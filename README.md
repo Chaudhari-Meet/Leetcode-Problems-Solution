@@ -445,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0400-nth-digit](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0441-arranging-coins) |
@@ -1306,4 +1307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Chaudhari-Meet/Leetcode-Problems-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
